@@ -15,6 +15,9 @@ public class Product {
     private Integer stock;
     private BigDecimal price;
 
+    @Version
+    private Long version;
+
     public Product() {
     }
 
@@ -40,6 +43,10 @@ public class Product {
         return price;
     }
 
+    public Long getVersion() {
+        return version;
+    }
+
     public void setId(Long id) {
         this.id = id;
     }
@@ -54,5 +61,9 @@ public class Product {
 
     public void setPrice(BigDecimal price) {
         this.price = price;
+    }
+
+    public void setVersion(Long version) {
+        this.version = version;
     }
 }
